@@ -1,0 +1,362 @@
+.pagina {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #888;
+  height: 22px;
+}
+
+.breadcrumbLink {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #00000073;
+  cursor: pointer;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0%;
+}
+
+.breadcrumbLink:hover {
+  text-decoration: underline;
+}
+
+.breadcrumbAtual {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #333;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0%;
+}
+
+.card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.cardCep {
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  padding: 12px;
+  gap: 10px;
+  width: 100%;
+  opacity: 1;
+  margin-top: -24px;
+  box-shadow: 0px 1px 2px -2px #0000001a, 0px 3px 6px 0px #00000014, 0px 5px 12px 4px #00000011;
+  backdrop-filter: blur(48px);
+}
+
+.cardVolume {
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  padding: 12px;
+  gap: 10px;
+  width: 100%;
+  opacity: 1;
+  box-shadow: 0px 1px 2px -2px #0000001a, 0px 3px 6px 0px #00000014, 0px 5px 12px 4px #00000011;
+  backdrop-filter: blur(48px);
+}
+
+.cepContainer {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.seta {
+  font-size: 24px;
+  color: #7b2d8b;
+  font-weight: 700;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border: 1px solid #d9d9d9;
+  border-radius: 10px;
+  padding: 10px 14px;
+  flex: 1;
+  min-width: 0;
+}
+
+.campo label {
+  font-size: 12px;
+  color: #555;
+  font-weight: 500;
+}
+
+.campo input {
+  border: none;
+  outline: none;
+  font-size: 14px;
+  font-family: "Open Sans", sans-serif;
+  color: #333;
+  padding: 0;
+  background: transparent;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.campo input::placeholder {
+  color: #aaa;
+}
+
+.campo input[type="number"]::-webkit-outer-spin-button,
+.campo input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.campo input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.obrigatorio {
+  color: red;
+}
+
+.volumeHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 38px;
+  opacity: 1;
+}
+
+.volumeTitulo {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0%;
+  background: radial-gradient(100% 807.76% at 0% 0%, rgba(250, 69, 21, 0.8) 0%, rgba(203, 26, 153, 0.8) 32.34%, rgba(78, 18, 140, 0.8) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.remover {
+  background: none;
+  border: none;
+  color: #00000040;
+  cursor: pointer;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0%;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.inputsContainer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 24px;
+  border-radius: 8px;
+  opacity: 1;
+}
+
+.grid3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 900px) {
+  .grid3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cepContainer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .seta {
+    align-self: center;
+  }
+}
+
+@media (max-width: 560px) {
+  .grid3 {
+    grid-template-columns: 1fr;
+  }
+
+  .cardVolume,
+  .cardCep {
+    padding: 12px 8px;
+  }
+
+  .volumeHeader {
+    height: auto;
+  }
+}
+
+.acoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  align-items: center;
+}
+
+.btnAdicionar {
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: "Open Sans", sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: radial-gradient(100% 807.76% at 0% 0%, rgba(250, 69, 21, 0.8) 0%, rgba(203, 26, 153, 0.8) 32.34%, rgba(78, 18, 140, 0.8) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.btnCotar {
+  background: radial-gradient(100% 807.76% at 0% 0%, rgba(250, 69, 21, 0.8) 0%, rgba(203, 26, 153, 0.8) 32.34%, rgba(78, 18, 140, 0.8) 100%);
+  color: #fff;
+  border: none;
+  border-radius: 16px;
+  width: 152px;
+  height: 38px;
+  padding: 8px 9px;
+  gap: 8px;
+  opacity: 1;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0%;
+  white-space: nowrap;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btnCotar:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.cardResultado {
+  width: 100%;
+  max-width: 962px;
+  opacity: 1;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 1px 2px -2px #0000001a, 0px 3px 6px 0px #00000014, 0px 5px 12px 4px #00000011;
+}
+
+.resultado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 80px;
+  padding: 10px 32px;
+  border: 1px solid #f0f0f0;
+  opacity: 1;
+}
+
+.transportadora {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 120px;
+}
+
+.transportadoraNome {
+  display: inline-block;
+  background: #52acff;
+  color: #fff;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  border-radius: 4px;
+  padding: 3px 6px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.info small {
+  color: #999;
+  font-size: 12px;
+}
+
+.btnSelecionar {
+  border: 1px solid #7b2d8b;
+  background: none;
+  color: #7b2d8b;
+  border-radius: 20px;
+  padding: 6px 16px;
+  cursor: pointer;
+  font-family: "Open Sans", sans-serif;
+}
+
+.erro {
+  color: #e05c8a;
+  font-size: 13px;
+}
+
+.notaTransporte {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #00000073;
+  margin: 0;
+}
+
+.logoPlaceholder {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0f0f0;
+  border-radius: 4px;
+  font-size: 20px;
+}

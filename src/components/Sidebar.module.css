@@ -1,0 +1,142 @@
+.sidebar {
+  width: 252px;
+  min-height: 100vh;
+  background-color: #f5f2f7;
+  display: flex;
+  flex-direction: column;
+  padding: 0 12px 56px 12px;
+  gap: 12px;
+  transition: width 0.25s ease;
+  overflow: hidden;
+}
+
+.sidebarColapsada {
+  width: 64px;
+  align-items: center;
+  padding: 0 0 56px 0;
+}
+
+.sidebarColapsada .logoContainer {
+  justify-content: center;
+  padding-left: 0;
+  width: 100%;
+}
+
+.sidebarColapsada .menu {
+  align-items: center;
+  width: 100%;
+}
+
+.sidebarColapsada .menuItem {
+  justify-content: center;
+  padding: 8px;
+  width: auto;
+}
+
+.setaRotacionada {
+  transform: rotate(180deg);
+  transition: transform 0.25s ease;
+}
+
+.btnColapsar img {
+  transition: transform 0.25s ease;
+}
+
+.logoContainer {
+  width: 228px;
+  justify-content: space-between;
+  padding-top: 32px;
+  padding-bottom: 32px;
+  padding-left: 17px;
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  width: 228px;
+  height: 38px;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  width: 179px;
+  gap: 8px;
+}
+
+.logoTexto {
+  display: flex;
+  gap: 2px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.logoSmart {
+  background: linear-gradient(135deg, #fa4515, #cb1a99);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.logoEnvios {
+  color: #4e128c;
+}
+
+.btnColapsar {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+
+.perfil {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ola {
+  font-size: 13px;
+  color: #888;
+}
+
+.ola span {
+  background: linear-gradient(135deg, #fa4515, #cb1a99, #4e128c);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 600;
+}
+
+.menuTitulo {
+  font-size: 10px;
+  font-weight: 700;
+  font-family: "Open Sans", sans-serif;
+  line-height: 22px;
+  color: #aaa;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: radial-gradient(circle at 30% 50%, #640e8f, #2e0248);
+  color: #fff;
+  padding: 8px 9px;
+  border-radius: 16px;
+  font-family: "Open Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+  letter-spacing: 0;
+  text-decoration: none;
+  white-space: nowrap;
+  width: fit-content;
+}

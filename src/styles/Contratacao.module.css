@@ -1,0 +1,423 @@
+.pagina {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #888;
+  height: 22px;
+}
+
+.breadcrumbLink {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #00000073;
+  cursor: pointer;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0%;
+}
+
+.breadcrumbLink:hover {
+  text-decoration: underline;
+}
+
+.breadcrumbAtual {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #333;
+  font-weight: 600;
+}
+
+.secaoTitulo {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0%;
+  color: #333;
+}
+
+.secaoTituloEnvio {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0%;
+  color: #333;
+}
+
+.subTitulo {
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 12px;
+  margin-top: 8px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow:
+    0px 1px 2px -2px #0000001a,
+    0px 3px 6px 0px #00000014,
+    0px 5px 12px 4px #00000011;
+  backdrop-filter: blur(48px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.origemDestino {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 0;
+}
+
+.origemDestino > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.origemDestino small {
+  color: #999;
+  font-size: 12px;
+}
+
+.origemDestino strong {
+  font-size: 14px;
+}
+
+.linha {
+  flex: 1;
+  height: 1px;
+  background-image: repeating-linear-gradient(
+    to right,
+    #52acff 0,
+    #52acff 5px,
+    transparent 5px,
+    transparent 10px
+  );
+  opacity: 1;
+}
+
+.transportadoras {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.itemTransportadora {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border: 1px solid #e8e8e8;
+  border-radius: 10px;
+}
+
+.selecionado {
+  border-color: #52acff;
+  background: transparent;
+}
+
+.transportadoraInfo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  min-width: 120px;
+}
+
+.transportadoraNome {
+  display: block;
+  color: #52acff;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.info small {
+  color: #999;
+  font-size: 12px;
+}
+
+.info strong {
+  font-size: 13px;
+}
+
+.btnSelecionar {
+  border: 1px solid #cb1a99;
+  background: none;
+  color: #cb1a99;
+  border-radius: 20px;
+  padding: 6px 16px;
+  cursor: pointer;
+  font-family: "Open Sans", sans-serif;
+  font-size: 13px;
+}
+
+.btnSelecionado {
+  background: radial-gradient(circle at 30% 50%, #cb1a99, #4e128c);
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 16px;
+  cursor: pointer;
+  font-family: "Open Sans", sans-serif;
+  font-size: 13px;
+}
+
+.btnMostrarOutros {
+  background: linear-gradient(90deg, rgba(250, 69, 21, 0.8) 0%, rgba(203, 26, 153, 0.8) 32.34%, rgba(78, 18, 140, 0.8) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  font-family: "Open Sans", sans-serif;
+  align-self: center;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  border: 1px solid #e8e8e8;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tabela th {
+  text-align: left;
+  color: #999;
+  font-weight: 500;
+  padding: 12px 16px;
+  background: #fafafa;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.tabela td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #333;
+}
+
+.inputTabela {
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 13px;
+  font-family: "Open Sans", sans-serif;
+  width: 100%;
+  outline: none;
+}
+
+.inputTabela:focus {
+  border-color: #7b2d8b;
+}
+
+.totais {
+  display: flex;
+  gap: 32px;
+  color: #555;
+  padding: 4px 0;
+  justify-content: center;
+  align-items: center;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0%;
+}
+
+.msgDivergencia {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0%;
+  color: #ff1416;
+  text-align: center;
+  margin: 0;
+}
+
+.btnEditar {
+  background: none;
+  border: 1px solid #ccc;
+  border-radius: 16px;
+  width: 85px;
+  height: 38px;
+  padding: 8px 9px;
+  gap: 8px;
+  opacity: 1;
+  cursor: pointer;
+  font-size: 13px;
+  font-family: "Open Sans", sans-serif;
+  align-self: flex-start;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border: 1px solid #d9d9d9;
+  border-radius: 10px;
+  padding: 10px 14px;
+  min-width: 0;
+}
+
+.campo label {
+  font-size: 12px;
+  color: #555;
+  font-weight: 500;
+}
+
+.campo input {
+  border: none;
+  outline: none;
+  font-size: 14px;
+  font-family: "Open Sans", sans-serif;
+  color: #333;
+  padding: 0;
+  background: transparent;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.campo input:disabled {
+  color: #aaa;
+  cursor: not-allowed;
+}
+
+.campo input::placeholder {
+  color: #aaa;
+}
+
+.obrigatorio {
+  color: red;
+}
+
+.erroField {
+  font-size: 11px;
+  color: #ff1416;
+  margin-top: 2px;
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.grid3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.grid4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 900px) {
+  .grid4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .grid4,
+  .grid3,
+  .grid2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .acoes {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btnNovaCotacao,
+  .btnCriarPedido {
+    justify-content: center;
+  }
+}
+
+.acoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.btnNovaCotacao {
+  background: linear-gradient(90deg, rgba(250, 69, 21, 0.8) 0%, rgba(203, 26, 153, 0.8) 50%, rgba(78, 18, 140, 0.8) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-family: "Open Sans", sans-serif;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btnCriarPedido {
+  background: linear-gradient(90deg, rgba(250, 69, 21, 0.8) 0%, rgba(203, 26, 153, 0.8) 32.34%, rgba(78, 18, 140, 0.8) 100%);
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
